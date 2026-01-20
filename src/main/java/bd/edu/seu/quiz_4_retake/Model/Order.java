@@ -19,7 +19,7 @@ public class Order {
 
     private String id;
     private String customerName;
-    private Integer Quantity;
+    private int Quantity;
     private BigDecimal price;
     private String status;
     private LocalDateTime localDateTime;
